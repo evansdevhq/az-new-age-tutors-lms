@@ -34,7 +34,7 @@ nav a:active,nav a.active{background:var(--gold);color:var(--navy);border-color:
 .btn:disabled{opacity:.55}
 .hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:30px}
 .hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:var(--r);padding:16px}
-.hero-stats b{font-size:24px;color:var(--gold2);display:block}
+.hero-stats b{font-size:36px;line-height:1.05;color:var(--gold2);display:block}
 .hero-stats span{font-size:14px;color:#dbe6f7}
 /* Sections */
 section{padding:36px 0 8px}
@@ -160,7 +160,7 @@ nav a{padding:12px 14px;font-size:15px;flex:1 1 21%;justify-content:center}
 a.card:hover,a.card:active{transform:translateY(-5px);box-shadow:0 14px 30px rgba(7,26,51,.16);border-color:var(--teal2)}
 .btn{transition:transform .2s ease,box-shadow .2s ease}
 .btn:hover,.btn:active{transform:translateY(-2px);box-shadow:0 10px 22px rgba(7,26,51,.22)}
-.bar i{animation:growBar 1.4s ease both}
+.bar i{animation:growBar .9s ease-out}
 .will-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .will-reveal.revealed{opacity:1;transform:none}
 .photo-band{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
