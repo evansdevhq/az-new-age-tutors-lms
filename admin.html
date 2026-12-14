@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Portal · A-Z New Age Tutors</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo"><img src="images/logo.png" alt="A-Z New Age Tutors logo"></div>
+      <div><h1>A-Z New Age Tutors</h1><p>Home Tutoring Agency · Abuja, Nigeria</p></div>
+      <div class="sp"></div>
+      <a class="wa-top" href="https://wa.me/2348092574598?text=Hello%20A-Z%20New%20Age%20Tutors%2C%20I%20would%20like%20to%20ask%20about%20tutoring.">WhatsApp A-Z</a>
+    </div>
+    <nav>
+      <a href="index.html">Home</a><a href="programmes.html">Programmes</a><a href="spelling-bee.html">Spelling Bee</a><a href="enrol.html">Enrol</a>
+      <a href="admin.html">Admin</a><a href="tutor.html">Tutor</a><a href="parent.html">Parent</a><a href="student.html">Student</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head"><div class="wrap">
+  <p class="kicker">Admin Portal</p>
+  <h2>Welcome back, A-Z Office</h2>
+  <p>Learners, tutors, enrolments, matching, timetable and payments — the whole agency at a glance.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>128</b><span>Active learners</span></div>
+    <div class="stat"><b>34</b><span>Screened tutors</span></div>
+    <div class="stat"><b id="waiting-count">3</b><span>Enrolments waiting</span></div>
+    <div class="stat"><b>96%</b><span>Lessons completed this month</span></div>
+  </div>
+  <div class="status" id="admin-status"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="kicker">Enrolments</p><h2>Waiting for approval</h2><p>Approve new enrolments, then match each learner with a tutor below.</p></div>
+  <div class="tbl-wrap"><table>
+    <tr><th>Learner</th><th>Class</th><th>Programme</th><th>Location</th><th>Status</th><th>Action</th></tr>
+    <tr><td><b>Zainab Yusuf</b></td><td>Primary 5</td><td>Mathematics &amp; English</td><td>Abuja · Home</td><td><span class="pill wait">Waiting</span></td><td><button class="btn small navy approve-btn" data-name="Zainab Yusuf">Approve</button></td></tr>
+    <tr><td><b>Tobi Adeyemi</b></td><td>SS 2</td><td>WAEC / JAMB preparation</td><td>Lagos · Virtual</td><td><span class="pill wait">Waiting</span></td><td><button class="btn small navy approve-btn" data-name="Tobi Adeyemi">Approve</button></td></tr>
+    <tr><td><b>Chiamaka Eze</b></td><td>JSS 1</td><td>French &amp; Coding</td><td>Port Harcourt · Virtual</td><td><span class="pill wait">Waiting</span></td><td><button class="btn small navy approve-btn" data-name="Chiamaka Eze">Approve</button></td></tr>
+  </table></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="kicker">Tutor Matching</p><h2>Match learners with tutors</h2><p>Choose a tutor for each new learner. Matches are saved on this device.</p></div>
+  <ul class="list">
+    <li><div class="grow"><b>Zainab Yusuf</b><small>Primary 5 · Mathematics &amp; English · Abuja</small><small class="match-out">Not matched yet</small></div>
+      <select class="match-select" data-learner="Zainab Yusuf" style="max-width:260px"><option value="">Choose tutor…</option><option>Mrs Bello — Maths &amp; English</option><option>Mr Okafor — Mathematics</option><option>Miss Ade — English</option></select></li>
+    <li><div class="grow"><b>Tobi Adeyemi</b><small>SS 2 · WAEC / JAMB · Virtual</small><small class="match-out">Not matched yet</small></div>
+      <select class="match-select" data-learner="Tobi Adeyemi" style="max-width:260px"><option value="">Choose tutor…</option><option>Mr Okafor — Mathematics</option><option>Dr Eze — Sciences</option><option>Mrs Bello — Maths &amp; English</option></select></li>
+    <li><div class="grow"><b>Chiamaka Eze</b><small>JSS 1 · French &amp; Coding · Virtual</small><small class="match-out">Not matched yet</small></div>
+      <select class="match-select" data-learner="Chiamaka Eze" style="max-width:260px"><option value="">Choose tutor…</option><option>Madame Claire — French</option><option>Mr Dev — Coding</option><option>Miss Ade — English</option></select></li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="kicker">Learners</p><h2>Active learners</h2></div>
+  <div class="tbl-wrap"><table>
+    <tr><th>Learner</th><th>Class</th><th>Subjects</th><th>Tutor</th><th>Progress</th></tr>
+    <tr><td><b>Amara Okonkwo</b></td><td>Primary 5</td><td>Maths, English, Science</td><td>Mrs Bello</td><td><span class="pill ok">On track</span></td></tr>
+    <tr><td><b>Ibrahim Musa</b></td><td>JSS 2</td><td>Maths, French</td><td>Mr Okafor</td><td><span class="pill ok">On track</span></td></tr>
+    <tr><td><b>Funmi Alabi</b></td><td>SS 3</td><td>WAEC / JAMB</td><td>Dr Eze</td><td><span class="pill info">Exam term</span></td></tr>
+    <tr><td><b>David Nwosu</b></td><td>Primary 3</td><td>Reading, Maths</td><td>Miss Ade</td><td><span class="pill ok">On track</span></td></tr>
+  </table></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="grid2">
+    <div>
+      <div class="sec-head"><p class="kicker">Tutors</p><h2>Our tutors</h2></div>
+      <ul class="list">
+        <li><div class="grow"><b>Mrs Bello</b><small>Mathematics &amp; English · Abuja</small></div><span class="pill ok">Active</span></li>
+        <li><div class="grow"><b>Mr Okafor</b><small>Mathematics · Virtual</small></div><span class="pill ok">Active</span></li>
+        <li><div class="grow"><b>Madame Claire</b><small>French · Virtual</small></div><span class="pill ok">Active</span></li>
+        <li><div class="grow"><b>Mr Dev</b><small>Coding · Virtual</small></div><span class="pill ok">Active</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="sec-head"><p class="kicker">Timetable</p><h2>This week</h2></div>
+      <ul class="list">
+        <li><div class="grow"><b>Mon 4:00pm</b><small>Amara — Mathematics with Mrs Bello (Home)</small></div></li>
+        <li><div class="grow"><b>Tue 5:00pm</b><small>Funmi — WAEC Physics with Dr Eze (Virtual)</small></div></li>
+        <li><div class="grow"><b>Wed 4:30pm</b><small>Ibrahim — French with Madame Claire (Virtual)</small></div></li>
+        <li><div class="grow"><b>Sat 10:00am</b><small>Learning pod — Reading &amp; Maths (Abuja)</small></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="kicker">Payments</p><h2>Invoices &amp; payment status</h2><p>Amounts are set by the A-Z office for each family's programme.</p></div>
+  <div class="tbl-wrap"><table>
+    <tr><th>Family</th><th>Programme</th><th>Amount</th><th>Status</th></tr>
+    <tr><td><b>Okonkwo family</b></td><td>Maths, English, Science — monthly</td><td>Set by A-Z admin</td><td><span class="pill ok">Paid</span></td></tr>
+    <tr><td><b>Musa family</b></td><td>Maths &amp; French — monthly</td><td>Set by A-Z admin</td><td><span class="pill wait">Pending</span></td></tr>
+    <tr><td><b>Alabi family</b></td><td>WAEC / JAMB intensive</td><td>Set by A-Z admin</td><td><span class="pill ok">Paid</span></td></tr>
+  </table></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="grid2">
+    <form class="form-card" id="announce-form">
+      <h3 style="color:var(--navy);font-size:20px">Post an announcement</h3>
+      <label for="announce-text">Message to parents, tutors and students</label>
+      <textarea id="announce-text"></textarea>
+      <p style="margin-top:16px"><button class="btn navy" type="submit">Post announcement</button></p>
+      <div class="status" id="announce-status"></div>
+    </form>
+    <div>
+      <div class="sec-head"><p class="kicker">Announcements</p><h2>Latest</h2></div>
+      <ul class="list" id="announce-list">
+        <li><div class="grow"><b>Spelling Bee registration is open</b><small>Register your learner on the Spelling Bee page.</small></div></li>
+        <li><div class="grow"><b>Holiday learning pods</b><small>Small-group pods run through the holidays in Abuja and virtually.</small></div></li>
+      </ul>
+    </div>
+  </div>
+  <p style="margin-top:26px"><a class="btn ghost" style="color:var(--navy);border-color:var(--navy)" href="index.html">← Sign out to Home</a></p>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>A-Z New Age Tutors</h4><p>Home and virtual tutoring for all grades — Lagos, Abuja, Port Harcourt, Ibadan and families in the diaspora.</p></div>
+      <div><h4>Portal</h4><a href="admin.html">Admin</a><a href="tutor.html">Tutor</a><a href="parent.html">Parent</a><a href="student.html">Student</a></div>
+      <div><h4>Explore</h4><a href="programmes.html">Programmes</a><a href="spelling-bee.html">Spelling Bee</a><a href="enrol.html">Enrol / Free consultation</a><a href="lesson.html">Lessons</a><a href="quiz.html">Quizzes</a></div>
+      <div><h4>Contact A-Z</h4><a href="https://wa.me/2348092574598?text=Hello%20A-Z%20New%20Age%20Tutors%2C%20I%20would%20like%20to%20ask%20about%20tutoring.">WhatsApp +234 809 257 4598</a><a href="mailto:atoznewagetutors@gmail.com">atoznewagetutors@gmail.com</a></div>
+    </div>
+    <div class="base">
+      <span>© 2026 A-Z New Age Tutors · Abuja, Nigeria</span>
+      <span class="credit">Built by Evansdev · Favour Ifeoma · <a href="https://wa.me/2347069403441?text=Hello%20Favour%20Ifeoma%2C%20I%20saw%20the%20A-Z%20New%20Age%20Tutors%20learning%20portal.">WhatsApp +234 706 940 3441</a></span>
+    </div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

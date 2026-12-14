@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Portal · A-Z New Age Tutors</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo"><img src="images/logo.png" alt="A-Z New Age Tutors logo"></div>
+      <div><h1>A-Z New Age Tutors</h1><p>Home Tutoring Agency · Abuja, Nigeria</p></div>
+      <div class="sp"></div>
+      <a class="wa-top" href="https://wa.me/2348092574598?text=Hello%20A-Z%20New%20Age%20Tutors%2C%20I%20would%20like%20to%20ask%20about%20tutoring.">WhatsApp A-Z</a>
+    </div>
+    <nav>
+      <a href="index.html">Home</a><a href="programmes.html">Programmes</a><a href="spelling-bee.html">Spelling Bee</a><a href="enrol.html">Enrol</a>
+      <a href="admin.html">Admin</a><a href="tutor.html">Tutor</a><a href="parent.html">Parent</a><a href="student.html">Student</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head"><div class="wrap">
+  <p class="kicker">Student Portal</p>
+  <h2>Hello, Amara</h2>
+  <p>Primary 5 · Your lessons, quizzes, homework and achievements. Keep going — you are doing brilliantly.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>12</b><span>Lessons completed</span></div>
+    <div class="stat"><b id="last-quiz-score">—</b><span>Last quiz score</span></div>
+    <div class="stat"><b>5</b><span>Achievement badges</span></div>
+    <div class="stat"><b>Fri</b><span>Next lesson: Science</span></div>
+  </div>
+  <div class="status" id="student-status"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="kicker">My Subjects</p><h2>Continue learning</h2><p>Tap a subject to open its lesson page.</p></div>
+  <div class="grid">
+    <a class="card role-card" href="lesson.html?subject=maths"><div class="icon">∑</div><h3>Mathematics</h3><p>Fractions of a quantity, with worked examples.</p><span class="go">Open lesson →</span></a>
+    <a class="card role-card" href="lesson.html?subject=english"><div class="icon">Aa</div><h3>English</h3><p>Parts of speech, made simple and fun.</p><span class="go">Open lesson →</span></a>
+    <a class="card role-card" href="lesson.html?subject=science"><div class="icon">⚗</div><h3>Science</h3><p>States of matter: solid, liquid and gas.</p><span class="go">Open lesson →</span></a>
+    <a class="card role-card" href="lesson.html?subject=french"><div class="icon">Fr</div><h3>French</h3><p>Greetings and introducing yourself.</p><span class="go">Open lesson →</span></a>
+    <a class="card role-card" href="lesson.html?subject=coding"><div class="icon">&lt;/&gt;</div><h3>Coding</h3><p>What a variable is, with real code.</p><span class="go">Open lesson →</span></a>
+    <a class="card role-card" href="quiz.html"><div class="icon">?</div><h3>Quizzes</h3><p>Test yourself and see explanations instantly.</p><span class="go">Start quiz →</span></a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="kicker">Homework</p><h2>My homework</h2><p>Finish each task, then tap Submit so your tutor can mark it.</p></div>
+  <ul class="list" id="student-homework">
+    <li><div class="grow"><b>Fractions worksheet, questions 1–10</b><small>Mathematics · Due Friday</small></div><button class="btn small navy submit-hw" data-id="hw-fractions">Submit</button></li>
+    <li><div class="grow"><b>Comprehension passage + questions</b><small>English · Due Wednesday</small></div><button class="btn small navy submit-hw" data-id="hw-comprehension">Submit</button></li>
+    <li><div class="grow"><b>States of matter diagram</b><small>Science · Due Monday</small></div><button class="btn small navy submit-hw" data-id="hw-matter">Submit</button></li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <div class="grid2">
+    <div class="card">
+      <span class="tag">Achievements</span>
+      <h3 style="font-size:20px;margin-bottom:14px">Your badges</h3>
+      <div class="badge-row">
+        <span class="badge">★ Reading Star</span>
+        <span class="badge">★ Fractions Pro</span>
+        <span class="badge">★ Quiz Champion</span>
+        <span class="badge">★ Homework Hero</span>
+        <span class="badge">★ Spelling Bee Finalist</span>
+      </div>
+      <p style="margin-top:16px">Two more quizzes with full marks earns the Gold Scholar badge.</p>
+    </div>
+    <div class="card" style="background:linear-gradient(140deg,var(--navy),#123a6e);color:#fff;border:none">
+      <span class="tag">Competition</span>
+      <h3 style="color:#fff;font-size:22px">Spelling Bee practice</h3>
+      <p style="color:#dbe6f7">Hear the word, type the spelling, and build your confidence for competition day.</p>
+      <p style="margin-top:18px"><a class="btn" href="spelling-bee.html">Practise spelling →</a></p>
+    </div>
+  </div>
+  <p style="margin-top:26px"><a class="btn ghost" style="color:var(--navy);border-color:var(--navy)" href="index.html">← Sign out to Home</a></p>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>A-Z New Age Tutors</h4><p>Home and virtual tutoring for all grades — Lagos, Abuja, Port Harcourt, Ibadan and families in the diaspora.</p></div>
+      <div><h4>Portal</h4><a href="admin.html">Admin</a><a href="tutor.html">Tutor</a><a href="parent.html">Parent</a><a href="student.html">Student</a></div>
+      <div><h4>Explore</h4><a href="programmes.html">Programmes</a><a href="spelling-bee.html">Spelling Bee</a><a href="enrol.html">Enrol / Free consultation</a><a href="lesson.html">Lessons</a><a href="quiz.html">Quizzes</a></div>
+      <div><h4>Contact A-Z</h4><a href="https://wa.me/2348092574598?text=Hello%20A-Z%20New%20Age%20Tutors%2C%20I%20would%20like%20to%20ask%20about%20tutoring.">WhatsApp +234 809 257 4598</a><a href="mailto:atoznewagetutors@gmail.com">atoznewagetutors@gmail.com</a></div>
+    </div>
+    <div class="base">
+      <span>© 2026 A-Z New Age Tutors · Abuja, Nigeria</span>
+      <span class="credit">Built by Evansdev · Favour Ifeoma · <a href="https://wa.me/2347069403441?text=Hello%20Favour%20Ifeoma%2C%20I%20saw%20the%20A-Z%20New%20Age%20Tutors%20learning%20portal.">WhatsApp +234 706 940 3441</a></span>
+    </div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
